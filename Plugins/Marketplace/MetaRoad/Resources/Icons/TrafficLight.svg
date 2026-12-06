@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   viewBox="-5 -10 110 110"
+   id="svg12"
+   sodipodi:docname="TrafficLight.svg"
+   width="110"
+   height="110"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs12" />
+  <sodipodi:namedview
+     id="namedview12"
+     pagecolor="#1f3c6d"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.1416667"
+     inkscape:cx="88.029196"
+     inkscape:cy="69.635036"
+     inkscape:window-width="2880"
+     inkscape:window-height="1514"
+     inkscape:window-x="3829"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg12" />
+  <path
+     d="m 66.209742,-5.3129559 c 2.78493,0 5.045216,2.260285 5.045216,5.045215 V 90.516951 c 0,2.78493 -2.260286,5.045215 -5.045216,5.045215 H 35.947748 c -2.78493,0 -5.045216,-2.260285 -5.045216,-5.045215 V -0.2677409 c 0,-2.78493 2.260286,-5.045215 5.045216,-5.045215 z M 51.078745,33.021486 c -6.679983,0 -12.103635,5.423652 -12.103635,12.103636 0,6.679983 5.423652,12.103635 12.103635,12.103635 6.679983,0 12.103635,-5.423652 12.103635,-12.103635 0,-6.679984 -5.423652,-12.103636 -12.103635,-12.103636 z m 0,30.261995 c -6.679983,0 -12.103635,5.423652 -12.103635,12.103635 0,6.679983 5.423652,12.103635 12.103635,12.103635 6.679983,0 12.103635,-5.423652 12.103635,-12.103635 0,-6.679983 -5.423652,-12.103635 -12.103635,-12.103635 z m 0,-60.5226973 c -6.679983,0 -12.103635,5.423652 -12.103635,12.1036353 0,6.679983 5.423652,12.103635 12.103635,12.103635 6.679983,0 12.103635,-5.423652 12.103635,-12.103635 0,-6.6799833 -5.423652,-12.1036353 -12.103635,-12.1036353 z"
+     fill-rule="evenodd"
+     id="path1"
+     style="stroke-width:1.29159;fill:#ffffff" />
+  <path
+     d="m 59.850916,14.86267 c 0,4.844372 -3.927283,8.771654 -8.771654,8.771654 -4.844372,0 -8.771654,-3.927282 -8.771654,-8.771654 0,-4.848753 3.927282,-8.7760355 8.771654,-8.7760355 4.844371,0 8.771654,3.9272825 8.771654,8.7760355 z"
+     fill-rule="evenodd"
+     id="path2"
+     style="opacity:0.503;fill:#ffffff;stroke-width:1.12333" />
+  <path
+     d="m 59.960706,75.385394 c 0,4.905007 -3.976438,8.881444 -8.881444,8.881444 -4.905006,0 -8.881444,-3.976437 -8.881444,-8.881444 0,-4.905005 3.976438,-8.885879 8.881444,-8.885879 4.905006,0 8.881444,3.980874 8.881444,8.885879 z"
+     fill-rule="evenodd"
+     id="path3"
+     style="opacity:0.503;fill:#ffffff;stroke-width:1.13739" />
+  <path
+     d="m 60.289091,45.124773 c 0,5.086366 -4.123464,9.209831 -9.209829,9.209831 -5.086366,0 -9.209829,-4.123465 -9.209829,-9.209831 0,-5.090964 4.123463,-9.214429 9.209829,-9.214429 5.086365,0 9.209829,4.123465 9.209829,9.214429 z"
+     fill-rule="evenodd"
+     id="path4"
+     style="opacity:0.503;fill:#ffffff;stroke-width:1.17945" />
+  <path
+     d="M 24.885324,4.7730836 H 12.781689 V 10.82742 L 20.8491,24.949684 h 4.036224 z"
+     fill-rule="evenodd"
+     id="path6"
+     style="fill:#ffffff;stroke-width:1.29159" />
+  <path
+     d="M 24.885324,35.033786 H 12.781689 v 6.054337 L 20.8491,55.210387 h 4.036224 z"
+     fill-rule="evenodd"
+     id="path7"
+     style="fill:#ffffff;stroke-width:1.29159" />
+  <path
+     d="M 24.885324,65.295781 H 12.781689 v 6.054336 L 20.8491,85.472381 h 4.036224 z"
+     fill-rule="evenodd"
+     id="path8"
+     style="fill:#ffffff;stroke-width:1.29159" />
+  <path
+     d="M 77.273458,4.7730836 H 89.377093 V 10.82742 l -8.067411,14.122264 h -4.036224 z"
+     fill-rule="evenodd"
+     id="path9"
+     style="fill:#ffffff;stroke-width:1.29159" />
+  <path
+     d="m 77.273458,35.033786 h 12.103635 v 6.054337 l -8.067411,14.122264 h -4.036224 z"
+     fill-rule="evenodd"
+     id="path10"
+     style="fill:#ffffff;stroke-width:1.29159" />
+  <path
+     d="m 77.273458,65.295781 h 12.103635 v 6.054336 l -8.067411,14.122264 h -4.036224 z"
+     fill-rule="evenodd"
+     id="path11"
+     style="fill:#ffffff;stroke-width:1.29159" />
+</svg>
